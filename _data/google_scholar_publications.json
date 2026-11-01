@@ -39,7 +39,7 @@
     "venue": "NeuroImage",
     "year": "2025",
     "url": "https://doi.org/10.1016/j.neuroimage.2025.121069",
-    "citations": 4,
+    "citations": 5,
     "pdf": "https://changwen-wu.github.io/files/Wu_Neuroimage_CBFnetworks.pdf",
     "role": "lead"
   },
@@ -50,7 +50,7 @@
     "venue": "NeuroImage",
     "year": "2024",
     "url": "https://doi.org/10.1016/j.neuroimage.2024.120762",
-    "citations": 10,
+    "citations": 9,
     "pdf": "https://www.sciencedirect.com/science/article/pii/S1053811924002593/pdfft?md5=fdb7017bcf0a36b0a239089d98332d10&pid=1-s2.0-S1053811924002593-main.pdf",
     "role": "contributor"
   },
@@ -61,7 +61,7 @@
     "venue": "Cerebral Cortex",
     "year": "2023",
     "url": "https://doi.org/10.1093/cercor/bhad178",
-    "citations": 23,
+    "citations": 24,
     "pdf": "https://changwen-wu.github.io/files/Yin_manuscrpt_morph.pdf",
     "role": "contributor"
   }
